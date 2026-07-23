@@ -9,3 +9,6 @@ desktop.ini
 # Dépendances / logs éventuels
 node_modules/
 *.log
+
+# Notes de travail internes (non partagées)
+CLAUDE.md
